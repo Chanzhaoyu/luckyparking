@@ -17,3 +17,7 @@ pnpm dev
 ```
 pnpm build
 ```
+
+## Generate with AI
+
+Gemini 3 Pro
